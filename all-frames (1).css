@@ -1,0 +1,660 @@
+/* Find It — CSS for all Figma frames, in order
+   Body classes: page-home (Frame 1), page-ids (Frame 2), page-bags (Frame 3) */
+
+:root {
+  --yellow: #efed5c;
+  --yellow-soft: #f4ee75;
+  --cream: #fbffe3;
+  --card: #fffff8;
+  --navy: #182447;
+  --blue: #233ea6;
+  --grey: #444e61;
+  --line: #d7dec4;
+  --shelf-light: #c55e1e;
+  --shelf-dark: #8f4212;
+}
+
+/* ==================================================================
+   FRAME 1 · Find It · Homepage (Figma Page 1)  ·  <body class="page-home">
+   ================================================================== */
+.page-home * { box-sizing: border-box; margin: 0;
+}
+body.page-home {
+  font-family: "Inter", sans-serif;
+  background: var(--yellow);
+  display: flex;
+  justify-content: center;
+}
+/* Fixed artboard: 1167 × 844 */
+.page-home .frame {
+  position: relative;
+  width: 1167px;
+  height: 844px;
+  background: var(--yellow);
+  overflow: hidden;
+}
+.page-home .frame__bg { position: absolute; left: 0; top: 0; width: 1167px; height: 676px;
+}
+.page-home .panel { position: absolute; left: 27px; top: 26px; width: 1116px; height: 794px; background: var(--cream);
+}
+/* Shared button */
+.page-home .btn {
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 600; font-size: 15px; line-height: 19px;
+  text-decoration: none; cursor: pointer;
+}
+.page-home .btn--outline { background: #fff; border: 1px solid var(--blue); border-radius: 10px; color: var(--blue);
+}
+.page-home .btn--primary { background: var(--blue); border: 0; border-radius: 10px; color: #fff;
+}
+/* 01 · Header */
+.page-home .site-header { position: absolute; left: 65px; top: 37px; width: 1037px; height: 68px;
+}
+.page-home .tag {
+  position: absolute; left: 0; top: 10px; width: 149px; height: 34px;
+  background: var(--yellow-soft); border-radius: 17px;
+  font-weight: 700; font-size: 13px; line-height: 34px; text-align: center; color: var(--navy);
+}
+.page-home .site-header .btn { position: absolute; left: 846px; top: 5px; width: 191px; height: 44px;
+}
+.page-home .site-header__rule { position: absolute; left: 0; top: 58px; width: 1037px; height: 1px; border: 0; background: var(--line);
+}
+/* 02 · Hero */
+.page-home .hero { position: absolute; left: 34px; top: 83px; width: 1087px; height: 356px;
+}
+.page-home .wordmark { position: absolute; left: 303px; top: 9px; width: 481px; height: 94px;
+}
+.page-home .wm { position: absolute; display: block;
+}
+.page-home .wm-f { left: 8px;   top: 5px;    width: 53.9px; height: 82.8px; transform: rotate(-12.05deg);
+}
+.page-home .wm-i1 { left: 76px;  top: 4.5px;  width: 30px;   height: 60px;   transform: rotate(12.35deg);
+}
+.page-home .wm-n { left: 123px; top: 5.5px;  width: 57px;   height: 72px;   transform: rotate(4.84deg);
+}
+.page-home .wm-d { left: 195px; top: 18px;   width: 56.7px; height: 59.2px; transform: rotate(-15.73deg);
+}
+.page-home .wm-i2 { left: 321px; top: 5.5px;  width: 27.7px; height: 65.9px; transform: rotate(164.84deg);
+}
+.page-home .wm-t { left: 344px; top: 16.5px; width: 67px;   height: 58px;   transform: rotate(8.3deg);
+}
+.page-home .wm-bang { left: 425px; top: 5.5px;  width: 46.6px; height: 82.2px; transform: rotate(14.54deg);
+}
+.page-home .illustrations { position: absolute; inset: 0; pointer-events: none;
+}
+.page-home .flower { position: absolute; display: block;
+}
+.page-home .flower--left { left: 52px;  top: 30px; width: 126px; height: 124px; transform: rotate(-55.34deg);
+}
+.page-home .flower--right { left: 935px; top: 6px;  width: 126px; height: 116px;
+}
+.page-home .handshake { position: absolute; left: 913px; top: 137px; width: 141px; height: 86px; object-fit: cover;
+}
+.page-home .ring-outer { position: absolute; left: 64.4px; top: 173.4px; width: 113.6px; height: 113.6px; transform: rotate(42.15deg);
+}
+.page-home .stamp { position: absolute; left: 63px; top: 171px; width: 117px; height: 117px;
+}
+.page-home .stamp__ring { position: absolute; left: 6px; top: 6px; width: 103px; height: 103px; transform: rotate(-1deg);
+}
+.page-home .stamp__text { position: absolute; left: 10px; top: 41px; font-family: "Anton", sans-serif; font-size: 20px; color: #000; white-space: nowrap;
+}
+.page-home .stamp__divider { position: absolute; left: 9px; top: 40px; width: 102px; height: 2.3px; background: #ff1201; transform: rotate(-1deg);
+}
+.page-home .hero__title {
+  position: absolute; left: 245px; top: 116px; width: 597px;
+  font-size: 48px; font-weight: 700; line-height: 61px; text-align: center; color: var(--navy);
+}
+.page-home .hero__sub {
+  position: absolute; left: 247px; top: 185px; width: 593px;
+  font-size: 17px; line-height: 22px; text-align: center; color: var(--grey);
+}
+.page-home .search { position: absolute; left: 239px; top: 235px; width: 609px; height: 110px;
+}
+.page-home .search__label { position: absolute; left: 0; top: 0; font-size: 14px; font-weight: 600; line-height: 18px; color: var(--navy);
+}
+.page-home .search__row {
+  position: absolute; left: 0; top: 29px; width: 609px; height: 60px;
+  background: #fff; border: 1px solid var(--blue); border-radius: 12px;
+}
+.page-home .search__input {
+  position: absolute; left: 16px; top: 0; width: 440px; height: 100%;
+  border: 0; outline: 0; background: transparent;
+  font: 400 17px/22px "Inter", sans-serif; color: var(--navy);
+}
+.page-home .search__input::placeholder { color: var(--grey); opacity: 1;
+}
+.page-home .search__row .btn { position: absolute; left: 486px; top: 5px; width: 116px; height: 48px;
+}
+/* 03 · Categories */
+.page-home .categories { position: absolute; left: 65px; top: 439px; width: 1066px; height: 241px;
+}
+.page-home .categories__title { font-size: 29px; line-height: 37px; font-weight: 700; color: var(--navy);
+}
+.page-home .categories__sub { position: absolute; top: 44px; font-size: 16px; line-height: 20px; color: var(--grey); white-space: nowrap;
+}
+.page-home .cards { position: absolute; top: 84px; left: 0; width: 1037px; display: flex; gap: 15px;
+}
+.page-home .card {
+  position: relative; flex: none; width: 248px; height: 111px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  text-decoration: none; color: inherit;
+}
+.page-home .card__arrow {
+  position: absolute; left: 15px; top: 12px; width: 32px; height: 29px;
+  border-radius: 8px; text-align: center; font-size: 17px; font-weight: 600; line-height: 29px; color: var(--navy);
+}
+.page-home .card__arrow--yellow { background: var(--yellow-soft);
+}
+.page-home .card__arrow--blue { background: #e8edff;
+}
+.page-home .card__arrow--green { background: #e8f3d8;
+}
+.page-home .card__arrow--peach { background: #ffe9dc;
+}
+.page-home .card__name { position: absolute; left: 15px; top: 48px; font-size: 17px; line-height: 22px; font-weight: 700; color: var(--navy); white-space: nowrap;
+}
+.page-home .card__desc { position: absolute; left: 15px; top: 77px; font-size: 14px; line-height: 18px; color: var(--grey); white-space: nowrap;
+}
+.page-home .card__img { position: absolute; display: block; object-fit: cover;
+}
+.page-home .card__img--wallet { left: 148.7px; top: 15.7px; width: 62.7px; height: 62.7px; transform: rotate(-36.68deg);
+}
+.page-home .card__img--id { left: 135px; top: 22px;   width: 85px; height: 85px; transform: rotate(3.36deg);
+}
+.page-home .card__img--phone { left: 164px; top: 7px;    width: 58px; height: 58px;
+}
+.page-home .card__img--watch { left: 177px; top: 13px;   width: 66px; height: 91px; transform: scaleX(-1);
+}
+/* 04 · Bottom strip */
+.page-home .callout {
+  position: absolute; left: 78px; top: 670px; width: 971px;
+  font-family: "Source Serif 4", "Source Serif Pro", serif;
+  font-style: italic; font-weight: 600; font-size: 36px; line-height: 20px; color: rgba(0, 0, 0, 0.87);
+}
+.page-home .number-form { position: absolute; left: 76px; top: 749px; width: 1026px; height: 41px;
+}
+.page-home .number-form__input {
+  width: 100%; height: 100%; padding: 0 6px;
+  background: #fff; border: 1px solid #000; border-radius: 76px; outline: 0;
+  font: 700 32px/1 "Playfair Display", serif; color: #615d5d; opacity: 0.9;
+  text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+.page-home .number-form__input::placeholder { color: #615d5d; opacity: 0.9;
+}
+.page-home .number-form__btn { position: absolute; left: 972px; top: 0; width: 39px; height: 33px; border: 0; border-radius: 56px; background: var(--blue); cursor: pointer;
+}
+.page-home .number-form__cursor { position: absolute; left: 929px; top: -17px; width: 126px; height: 136px; opacity: 0.9; object-fit: cover; pointer-events: none;
+}
+.page-home .deco-rect { position: absolute; left: 790px; top: 732px; width: 61px; height: 63px; pointer-events: none;
+}
+
+/* ==================================================================
+   SHARED · Shelf pages base styles (used by Frames 2 and 3)
+   ================================================================== */
+.page-shelf * { box-sizing: border-box; margin: 0;
+}
+body.page-shelf { background: var(--yellow); display: flex; justify-content: center;
+}
+/* Fixed artboard: 1167 × 844 */
+.page-shelf .frame { position: relative; width: 1167px; height: 844px; background: var(--yellow); overflow: hidden;
+}
+/* Positioning helper: every element sets --l, --t, --w, --h inline */
+.page-shelf .abs { position: absolute; left: var(--l); top: var(--t); width: var(--w); height: var(--h);
+}
+.page-shelf .panel { position: absolute; left: 23px; top: 37px; width: 1116px; height: 779px;
+}
+.page-shelf .deco-rect { position: absolute; left: 790px; top: 732px; width: 61px; height: 63px; pointer-events: none;
+}
+/* Header ----------------------------------------------------------- */
+.page-shelf .wordmark { position: absolute; width: 481px; height: 94px;
+}
+.page-shelf .wm { position: absolute; display: block;
+}
+.page-shelf .wm-f { left: 8px;   top: 5px;    width: 53.9px; height: 82.8px; transform: rotate(-12.05deg);
+}
+.page-shelf .wm-i1 { left: 76px;  top: 4.5px;  width: 30px;   height: 60px;   transform: rotate(12.35deg);
+}
+.page-shelf .wm-n { left: 123px; top: 5.5px;  width: 57px;   height: 72px;   transform: rotate(4.84deg);
+}
+.page-shelf .wm-d { left: 195px; top: 18px;   width: 56.7px; height: 59.2px; transform: rotate(-15.73deg);
+}
+.page-shelf .wm-i2 { left: 321px; top: 5.5px;  width: 27.7px; height: 65.9px; transform: rotate(164.84deg);
+}
+.page-shelf .wm-t { left: 344px; top: 16.5px; width: 67px;   height: 58px;   transform: rotate(8.3deg);
+}
+.page-shelf .wm-bang { left: 425px; top: 5.5px;  width: 46.6px; height: 82.2px; transform: rotate(14.54deg);
+}
+.page-shelf .flower { position: absolute; width: 120.5px; height: 127.7px; transform: rotate(-55.34deg);
+}
+.page-shelf .handshake { position: absolute; width: 141.5px; height: 85.8px; object-fit: cover;
+}
+.page-shelf .title { position: absolute; width: 597px; font: 700 48px/61px "Inter", sans-serif; text-align: center; color: var(--navy);
+}
+.page-shelf .sub { position: absolute; width: 593px; font: 400 17px/22px "Inter", sans-serif; text-align: center; color: var(--grey);
+}
+/* Shelf parts ------------------------------------------------------ */
+.page-shelf .leg,
+.page-shelf .beam,
+.page-shelf .board { background: var(--shelf-light); border-radius: 8px;
+}
+.page-shelf .back { background: var(--shelf-dark); border-radius: 8px;
+}
+.page-shelf .shelf-title { position: absolute; font: 400 48px/normal "Crimson Text", serif; color: #fff; white-space: nowrap;
+}
+.page-shelf .plus { position: absolute; border-radius: 50%; object-fit: cover;
+}
+/* Items ------------------------------------------------------------ */
+.page-shelf .item { position: absolute; object-fit: cover;
+}
+/* Rotated / flipped picture: outer box is the visual box,
+   --iw / --ih are the image's own size, --tf is its transform. */
+.page-shelf .pic { position: absolute; left: var(--l); top: var(--t); width: var(--w); height: var(--h); display: flex; align-items: center; justify-content: center;
+}
+.page-shelf .pic img { flex: none; width: var(--iw); height: var(--ih); object-fit: cover; transform: var(--tf, none);
+}
+/* Tag text */
+.page-shelf .note { position: absolute; font: 400 20px/normal "Crimson Text", serif; color: #000;
+}
+.page-shelf .note--small { font: 400 12px/normal "Inter", sans-serif; white-space: pre-wrap;
+}
+
+/* ==================================================================
+   FRAME 2 · IDs & cards + Electronics (Figma Page 2)  ·  <body class="page-shelf page-ids">
+   ================================================================== */
+.page-ids .wordmark-1 {
+  left:369px;
+  top:74px;
+}
+.page-ids .flower-1 {
+  left:66px;
+  top:60px;
+}
+.page-ids .handshake-1 {
+  left:924px;
+  top:77px;
+}
+.page-ids .title-1 {
+  left:311px;
+  top:181px;
+}
+.page-ids .sub-1 {
+  left:313px;
+  top:250px;
+}
+.page-ids .abs-1 {
+  --l:104px;
+  --t:318px;
+  --w:429px;
+  --h:499px;
+}
+.page-ids .abs-2 {
+  --l:67px;
+  --t:323px;
+  --w:37px;
+  --h:494px;
+}
+.page-ids .abs-3 {
+  --l:524px;
+  --t:304px;
+  --w:43px;
+  --h:513px;
+}
+.page-ids .abs-4 {
+  --l:67px;
+  --t:274px;
+  --w:500px;
+  --h:67px;
+}
+.page-ids .abs-5 {
+  --l:67px;
+  --t:474px;
+  --w:494px;
+  --h:37px;
+}
+.page-ids .abs-6 {
+  --l:67px;
+  --t:653px;
+  --w:494px;
+  --h:37px;
+}
+.page-ids .shelf-title-1 {
+  left:147px;
+  top:279px;
+}
+.page-ids .plus-1 {
+  left:83px;
+  top:279px;
+  width:45px;
+  height:45px;
+}
+.page-ids .item-1 {
+  left:112px;
+  top:368px;
+  width:131px;
+  height:109px;
+}
+.page-ids .pic-1 {
+  --l:236px;
+  --t:384px;
+  --w:150px;
+  --h:85px;
+  --iw:85px;
+  --ih:150px;
+  --tf:rotate(-90deg);
+}
+.page-ids .item-2 {
+  left:75px;
+  top:511px;
+  width:175px;
+  height:175px;
+}
+.page-ids .pic-2 {
+  --l:213px;
+  --t:572px;
+  --w:144px;
+  --h:82px;
+  --iw:82px;
+  --ih:144px;
+  --tf:rotate(-90deg);
+}
+.page-ids .note-1 {
+  left:263px;
+  top:594px;
+  width:97px;
+}
+.page-ids .abs-7 {
+  --l:646px;
+  --t:323px;
+  --w:428px;
+  --h:494px;
+}
+.page-ids .abs-8 {
+  --l:610px;
+  --t:304px;
+  --w:43px;
+  --h:513px;
+}
+.page-ids .abs-9 {
+  --l:1066px;
+  --t:308px;
+  --w:44px;
+  --h:509px;
+}
+.page-ids .abs-10 {
+  --l:610px;
+  --t:270px;
+  --w:500px;
+  --h:67px;
+}
+.page-ids .abs-11 {
+  --l:632px;
+  --t:474px;
+  --w:478px;
+  --h:37px;
+}
+.page-ids .abs-12 {
+  --l:616px;
+  --t:653px;
+  --w:494px;
+  --h:37px;
+}
+.page-ids .shelf-title-2 {
+  left:746px;
+  top:279px;
+}
+.page-ids .plus-2 {
+  left:632px;
+  top:279px;
+  width:44px;
+  height:44px;
+}
+.page-ids .item-3 {
+  left:666px;
+  top:357px;
+  width:101px;
+  height:101px;
+}
+.page-ids .pic-3 {
+  --l:744px;
+  --t:381px;
+  --w:146px;
+  --h:83px;
+  --iw:83px;
+  --ih:146px;
+  --tf:rotate(-90deg);
+}
+.page-ids .note-2 {
+  left:784px;
+  top:388px;
+  width:101px;
+}
+.page-ids .pic-4 {
+  --l:641.74px;
+  --t:542.74px;
+  --w:129.66px;
+  --h:129.66px;
+  --iw:92.58px;
+  --ih:92.58px;
+  --tf:scaleY(-1) rotate(-142.98deg);
+}
+.page-ids .pic-5 {
+  --l:746px;
+  --t:580px;
+  --w:128px;
+  --h:73px;
+  --iw:73px;
+  --ih:128px;
+  --tf:rotate(-90deg);
+}
+.page-ids .note-3 {
+  left:785px;
+  top:587px;
+  width:86px;
+  height:52px;
+}
+
+/* ==================================================================
+   FRAME 3 · Bags & wallets + Keys & accessories (Figma Page 3)  ·  <body class="page-shelf page-bags">
+   ================================================================== */
+.page-bags .wordmark-1 {
+  left:362px;
+  top:38px;
+}
+.page-bags .flower-1 {
+  left:58.5px;
+  top:24.4px;
+}
+.page-bags .handshake-1 {
+  left:917px;
+  top:41px;
+}
+.page-bags .title-1 {
+  left:304px;
+  top:145px;
+}
+.page-bags .sub-1 {
+  left:306px;
+  top:214px;
+}
+.page-bags .abs-1 {
+  --l:88px;
+  --t:287px;
+  --w:429px;
+  --h:499px;
+}
+.page-bags .abs-2 {
+  --l:60px;
+  --t:287px;
+  --w:37px;
+  --h:494px;
+}
+.page-bags .abs-3 {
+  --l:517px;
+  --t:268px;
+  --w:43px;
+  --h:513px;
+}
+.page-bags .abs-4 {
+  --l:60px;
+  --t:238px;
+  --w:500px;
+  --h:67px;
+}
+.page-bags .abs-5 {
+  --l:59px;
+  --t:467px;
+  --w:494px;
+  --h:37px;
+}
+.page-bags .abs-6 {
+  --l:67px;
+  --t:653px;
+  --w:494px;
+  --h:37px;
+}
+.page-bags .shelf-title-1 {
+  left:140px;
+  top:242px;
+  color:#f6f6f6;
+}
+.page-bags .plus-1 {
+  left:65px;
+  top:243px;
+  width:45px;
+  height:44px;
+}
+.page-bags .item-1 {
+  left:127px;
+  top:377px;
+  width:97px;
+  height:90px;
+}
+.page-bags .pic-1 {
+  --l:241px;
+  --t:386px;
+  --w:164px;
+  --h:84px;
+  --iw:84px;
+  --ih:164px;
+  --tf:rotate(-90deg);
+}
+.page-bags .note-1 {
+  left:297px;
+  top:409px;
+  width:108px;
+}
+.page-bags .item-2 {
+  left:119px;
+  top:539px;
+  width:114px;
+  height:114px;
+}
+.page-bags .pic-2 {
+  --l:229px;
+  --t:569px;
+  --w:141px;
+  --h:80px;
+  --iw:80px;
+  --ih:141px;
+  --tf:rotate(-90deg);
+}
+.page-bags .note-2 {
+  left:278px;
+  top:582px;
+  width:72.4px;
+  height:54px;
+  transform:rotate(1.8deg);
+}
+.page-bags .abs-7 {
+  --l:639px;
+  --t:287px;
+  --w:428px;
+  --h:494px;
+}
+.page-bags .abs-8 {
+  --l:603px;
+  --t:268px;
+  --w:43px;
+  --h:513px;
+}
+.page-bags .abs-9 {
+  --l:1059px;
+  --t:272px;
+  --w:44px;
+  --h:509px;
+}
+.page-bags .abs-10 {
+  --l:603px;
+  --t:234px;
+  --w:500px;
+  --h:67px;
+}
+.page-bags .abs-11 {
+  --l:632px;
+  --t:474px;
+  --w:478px;
+  --h:37px;
+}
+.page-bags .abs-12 {
+  --l:616px;
+  --t:653px;
+  --w:494px;
+  --h:37px;
+}
+.page-bags .shelf-title-2 {
+  left:667px;
+  top:237px;
+}
+.page-bags .plus-2 {
+  left:617px;
+  top:247px;
+  width:44px;
+  height:44px;
+}
+.page-bags .pic-3 {
+  --l:646px;
+  --t:368px;
+  --w:116px;
+  --h:99px;
+  --iw:116px;
+  --ih:99px;
+  --tf:scaleX(-1);
+}
+.page-bags .pic-4 {
+  --l:754px;
+  --t:385px;
+  --w:147px;
+  --h:84px;
+  --iw:84px;
+  --ih:147px;
+  --tf:rotate(-90deg);
+}
+.page-bags .note-3 {
+  left:807px;
+  top:406px;
+  width:92px;
+}
+.page-bags .pic-5 {
+  --l:656.16px;
+  --t:569.16px;
+  --w:106.1px;
+  --h:106.1px;
+  --iw:95px;
+  --ih:95px;
+  --tf:rotate(-82.83deg);
+}
+.page-bags .pic-6 {
+  --l:719px;
+  --t:536px;
+  --w:181.46px;
+  --h:134.07px;
+  --iw:92.15px;
+  --ih:162.07px;
+  --tf:rotate(-106.36deg);
+}
+.page-bags .note-4 {
+  left:784px;
+  top:558px;
+  width:98px;
+  height:73px;
+}
