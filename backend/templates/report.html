@@ -1,10 +1,14 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title> Report an Item</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Report an Item</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     </head>
     <body>
-        <h1> Report an lost or found item</h1>
+        <main>
+        <h1>Report a lost or found item</h1>
         <form method="POST">
             <label>Item name:</label>
             <input type= "text" name="item_name" required>
@@ -24,5 +28,6 @@
             <br><br>
             <button type="submit">Submit Report</button>
         </form>
+        </main>
     </body>
 </html>

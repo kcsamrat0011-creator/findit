@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    padding: 2rem;
+    background: #f4f6f8;
+    color: #222;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.item-card,
+form {
+    margin: 1rem 0;
+    padding: 1rem;
+    background: #fff;
+    border-radius: 8px;
+}
+
+input,
+select,
+button {
+    margin-top: 0.5rem;
+    padding: 0.6rem;
+}
+
+button {
+    cursor: pointer;
+}
