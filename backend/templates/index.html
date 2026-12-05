@@ -1,0 +1,16 @@
+
+
+<h1>WELCOME TO FINDIT</h1>
+<a href="/report">Report an Item</a>
+<h2> Recent lost and found items</h2>
+{% for item in items %}
+    <div>
+        <h3>{{ item.name }}</h3>
+        <p>Location: {{ item.location }}</p>
+        <p>Type: {{ item.type }}</p>
+        <p>Phone: {{ item.phone }}</p>
+        <form method="post" action="/delete/{{ loop.index0 }}" onsubmit="return confirm('Has this item been returned? Delete this report?');">
+            <button type="submit">Mark as found</button>
+        </form>
+    </div>
+{% endfor %}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Report an Item</title>
+    </head>
+    <body>
+        <h1> Report an lost or found item</h1>
+        <form method="POST">
+            <label>Item name:</label>
+            <input type= "text" name="item_name" required>
+            
+            <br><br>
+            <label> Location </label>
+            <input type= "text" name="item_location" required>
+            <br><br>
+            <label> phone number</label>
+            <input type="tel" name="item_phone" required>
+            <br><br>
+            <label> Report type:</label>
+            <select name="item_type" required>
+                <option value="lost">Lost</option>
+                <option value="found">Found</option>
+            </select>
+            <br><br>
+            <button type="submit">Submit Report</button>
+        </form>
+    </body>
+</html>
